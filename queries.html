@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Queries</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>❓ Student Queries</h2>
+
+    <form onsubmit="return submitQuery()">
+        <input type="text" id="subject" placeholder="Subject Name">
+        <textarea id="query" placeholder="Enter your query"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="reply" style="margin-top:10px;font-weight:bold;"></p>
+
+    <a href="student.html"><button>Back</button></a>
+</div>
+
+<script>
+function submitQuery() {
+    let subject = document.getElementById("subject").value;
+    let query = document.getElementById("query").value;
+
+    if(subject=="" || query=="") {
+        alert("All fields required");
+        return false;
+    }
+
+    document.getElementById("reply").innerHTML =
+        "📩 Faculty Reply: Your query on <b>" + subject +
+        "</b> has been received. Please check notes meanwhile.";
+
+    return false;
+}
+</script>
+
+</body>
+</html>

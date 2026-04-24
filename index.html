@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusSphere Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="card">
+    <img src="images/campus.png" class="logo">
+    <h2>Smart Campus Login</h2>
+    <form onsubmit="return login()">
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+        <select id="role">
+            <option value="">Select Role</option>
+            <option value="student">Student</option>
+            <option value="faculty">Faculty</option>
+        </select>
+        <button type="submit">Login</button>
+    </form>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
